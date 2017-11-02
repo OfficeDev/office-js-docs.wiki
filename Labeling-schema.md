@@ -14,7 +14,7 @@
 | **High Impact** | Issue that affects many use cases or makes a dramatic difference in perf/usability/etc​. |
 | **Loc – localization issue** | Identified by loc suppliers or response coordinator​​. |
 | **Needs More Info** | A response has been posted asking the original poster for clarification; waiting on their response​. Follow-up in a week, if no answer, then comment and close issue. |
-| **Not Actionable** This issue is not actionable, so no action will be taken​​. |
+| **Not Actionable** | This issue is not actionable, so no action will be taken​​. |
 | **Question** | This is a question, and the response coordinator is tracking down an answer​. |
 | **Request: Documentation** | This is a request for new documentation, which the DevX team may take into consideration​
 | **Request: Feature** | This is a request for a new feature, which the engineering team may take into consideration​
