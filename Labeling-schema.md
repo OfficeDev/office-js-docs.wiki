@@ -1,6 +1,6 @@
 |**Label**     | **Resolution details**                                                                           |
 | ------------ | ---------------------------------------------------------------------------------------------- |
-| **Area: XXX** | Identifies area of Office development (for determining who to assign an issue to). Areas may be added as needed, and each area will have an assigned owner on the DevX team.​ <br> -Add-in areas: Dialog API, Excel, Word, General Runtime, others TBD <br> -Graph areas: Auth, SDKs, Graph Explorer, others TBD​. |
+| **Area: XXX** | Identifies area of Office development (for determining who to assign an issue to). Areas may be added as needed, and each area will have an assigned owner on the DevX team.​ <br> *Add-in areas: Dialog API, Excel, Word, General Runtime, others TBD <br> *Graph areas: Auth, SDKs, Graph Explorer, others TBD​. |
 | **Blocker** | This issue prevents the use of the API, technique, or sample​. |
 | **Bug: Documentation** | This issue describes a bug in published documentation or samples, which has been logged internally​. |
 | **Bug: Product** | This issue describes a bug in a Microsoft product or service, which the response coordinator has logged internally​. |
