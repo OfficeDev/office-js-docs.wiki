@@ -41,7 +41,8 @@ Every new issue must be triaged: assign a label to the issue and assign to the a
 
 ## Additional info
 Some labels (e.g., Fixed/Not Actionable/Won't Fix) are intended primarily for reporting on a closed issue after the fact.​
-GitHub's web UI makes it easy to filter on labels.​ The "Under Investigation" label can be used to view all such issues in aggregate (as opposed to searching for issues assigned to a specific person).​
+- GitHub's web UI makes it easy to filter on labels.​ 
+- The "Under Investigation" label can be used to view all such issues in aggregate (as opposed to searching for issues assigned to a specific person).​
 
 Not Actionable vs. Won't Fix:​
 - Not Actionable = there is not a clear request for a specific change​.
