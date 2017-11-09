@@ -4,10 +4,10 @@ New issues will be checked at least twice a week when newly staged content is pu
 Every new issue must be triaged: assign a label to the issue and assign to the appropriate person to resolve and close. 
 
 ## Workflow
-**Opened** An issue or PR is opened in GitHub
-**Triaged** One or more labels have been assigned.​ The issue/PR may also be assigned to an individual, or that step may require further investigation.​
-**In work** A dialog is taking place – may be waiting on answers or more information, but the original poster is being engaged.​
-**Resolved** The issue/PR is closed or merged, and may be tagged with additional labels indicating the type of resolution.​
+- **Opened** An issue or PR is opened in GitHub.
+- **Triaged** One or more labels have been assigned.​ The issue/PR may also be assigned to an individual, or that step may require further investigation.​
+- **In work** A dialog is taking place – may be waiting on answers or more information, but the original poster is being engaged.​
+- **Resolved** The issue/PR is closed or merged, and may be tagged with additional labels indicating the type of resolution.​
 
 
 
@@ -40,9 +40,9 @@ Every new issue must be triaged: assign a label to the issue and assign to the a
 | **Won’t Fix** | Issue has been researched  and no action will be taken (a friendly explanation of the reason should be provided)​. |
 
 ## Additional info
-Some labels (e.g., Fixed/Not Actionable/Won't Fix) are intended primarily for reporting on closed issue after the fact.​
+Some labels (e.g., Fixed/Not Actionable/Won't Fix) are intended primarily for reporting on a closed issue after the fact.​
 GitHub's web UI makes it easy to filter on labels.​ The "Under Investigation" label can be used to view all such issues in aggregate (as opposed to searching for issues assigned to a specific person).​
 
 Not Actionable vs. Won't Fix:​
-Not Actionable = there is not a clear request for a specific change​.
-Won't Fix = there is a specific change requested, but we have decided that the change is not in the best interest of the broader community​.
+- Not Actionable = there is not a clear request for a specific change​.
+- Won't Fix = there is a specific change requested, but we have decided that the change is not in the best interest of the broader community​.
